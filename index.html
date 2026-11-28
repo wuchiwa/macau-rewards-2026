@@ -16,10 +16,11 @@
 <section id="calculatorWorkspace" class="card workspace-panel hidden">
 <div class="section-tag">CALCULATOR · REDEMPTION PLANNER</div><h2 style="margin:5px 0 4px">優惠券核銷計算</h2>
 <p class="muted" style="margin:0 0 14px">使用目前 APP 已載入的錢包及未核銷有效面額券試算，不會另行登入或重新讀取雲端。</p>
-<div class="calc-wallet-overview" id="calcWalletOverview"></div><div class="calc-fields"><div><label for="calcSpend">消費金額（MOP）</label><input id="calcSpend" type="number" min="1" step="1" inputmode="decimal" placeholder="輸入今次消費金額"></div><div><label for="calcMaxWallets">最多使用錢包數</label><select id="calcMaxWallets"><option value="all" selected>不限錢包數</option></select></div></div>
+<div class="calc-fields"><div><label for="calcSpend">消費金額（MOP）</label><input id="calcSpend" type="number" min="1" step="1" inputmode="decimal" placeholder="輸入今次消費金額"></div><div><label for="calcMaxWallets">最多使用錢包數</label><select id="calcMaxWallets"><option value="all" selected>不限錢包數</option></select></div></div>
 <div class="muted calc-inventory-hint" id="calcInventoryHint">正在整理可用優惠券…</div><button id="calcRun" type="button" style="width:100%;margin-top:12px">計算最佳方案</button>
 <div id="calcSummary" class="calc-summary muted">輸入消費金額，按「計算最佳方案」。</div><div id="calcDetails"></div>
 <div id="calcAction" class="calc-action hidden"><button id="calcRedeem" type="button" style="width:100%">核銷這些優惠券</button><div class="muted" id="calcActionHint">確認後會使用主 APP 原有核銷流程。</div></div>
+<div class="calc-wallet-overview" id="calcWalletOverview"></div>
 </section>
 <section class="card global-stats" id="globalStats">
   <div class="global-head">
